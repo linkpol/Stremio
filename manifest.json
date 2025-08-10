@@ -1,0 +1,23 @@
+{
+    "id": "org.zelka.portal",
+    "version": "1.0.0",
+    "name": "Zelka Portal",
+    "description": "Отваря сайта zelka.org",
+    "types": [
+        "movie"
+    ],
+    "catalogs": [
+        {
+            "type": "movie",
+            "id": "zelka-catalog",
+            "name": "Zelka Catalog"
+        }
+    ],
+    "resources": [
+        "catalog",
+        "stream"
+    ],
+    "idPrefixes": [
+        "zelka"
+    ]
+}

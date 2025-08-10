@@ -1,0 +1,11 @@
+{
+    "metas": [
+        {
+            "id": "zelka:1",
+            "type": "movie",
+            "name": "Отвори Zelka.org",
+            "description": "Натисни, за да отвориш сайта Zelka.org",
+            "poster": "https://zelka.org/favicon.ico"
+        }
+    ]
+}
